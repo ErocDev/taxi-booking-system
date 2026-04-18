@@ -1,0 +1,528 @@
+
+
+/*Customer Page*/
+
+
+.body2 {
+    background-color: rgb(190, 190, 190);
+}
+
+.main_section{
+    background-color: white;
+    
+    margin: 0 auto;
+    
+    padding: 40px;
+    
+}
+
+
+.contact_us_text{
+    text-align: center;
+}
+
+.map_image{
+    width: 600px;
+    height: 400px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.container2
+{
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+
+}
+
+.customer_request_button{
+    background-color: black;
+    color: white;
+}
+.customer_start_button{
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.closest_driver_section{
+    background-color: grey;
+}
+
+.accept_request_button{
+    background-color: black;
+    color: white;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+}
+.custFoot
+{
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer_title{
+    text-align: left;
+    padding: 10px;
+}
+
+
+.footer_contact{
+    
+    padding: 10px;
+}
+
+.icons {
+    margin-left: 30px ;
+    
+    gap: 20px;
+    padding-right: 40px;
+    font-size: 28px;
+}
+
+
+/*Role page*/
+
+.body1 {
+    background-image: rgb(190, 190, 190);
+}
+
+.body1 {
+    background-image: url("/images/backg1.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+}
+.container
+{
+    margin: 0 auto;
+    width:1140px;
+}
+.sec1{
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box
+{
+    position: relative;
+    width: 450px;
+    background-color: #ffff ;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 50px;
+    
+
+}
+.box__span
+{
+    display: flex;
+    justify-content: left;
+}
+.box__title{
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.box__title2
+{
+    font-size: 35px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+
+.box__gray-btn{
+    width: 60px;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    margin-top: 10px;
+    padding: 16px 30px;
+    background-color: #000;
+    border: 0;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    
+}
+
+.box__black-btn{
+    width: 40px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 10px;
+    padding: 16px 40px;
+    background-color: #000;
+    border: 0;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+.box__gray-btn:hover{
+    background-color: #E6E6E6;
+    color: #000;
+}
+.box__black-btn:hover{
+    background-color: #E6E6E6;
+    color: #000;
+}
+/* Driver Login */
+
+.window {
+    position: relative;
+    width: 395px;
+    background-color: #ffff ;
+    margin: 0 auto;
+    
+    padding: 40px 50px;
+}
+
+.sec2 {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.window__top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.window__title
+{
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+    margin: 15px 0;
+}
+
+.window__form_label1{
+    display: block;
+    font-size: 20px;
+}
+
+.window__form_label2
+{
+    display: block;
+    font-size: 20px; 
+}
+.window__form_input
+{
+    width: 390px;
+    display: block;
+    background-color: #D2C5C5;
+    margin: 10px 0 5px 0;
+    height: 50px;
+}
+.window__form_link-box{
+    display: flex;
+    justify-content: space-between;
+}
+.window__form_link-box_link{
+    font-size: 16px;
+    color: #000;
+    text-decoration: none;
+    
+}
+.window__form_link-box_link:hover{
+    text-decoration: underline;
+}
+
+.window__form_btn{
+    width: 50px;
+    display: block;
+    padding: 16px 29px;
+    border-radius: 5px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #000;
+    margin: 0 auto;
+    margin-top: 35px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.width{
+    width: 120px;
+}
+.window__form_btn:hover{
+    background-color: #D2C5C5;
+    color: #000;
+}
+.window__form_back{
+    display: flex;
+    justify-content: center;
+    color: #000;
+    text-decoration: none;
+    margin-top: 2px;
+}
+.window__form_back:hover{
+    text-decoration: underline;
+}
+
+.switch {
+    display: none;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+/* Driver Page */
+
+.driver__body {
+    background-color: rgb(190, 190, 190);
+}
+.driverHead{
+    
+    background-color: #2d9600;
+}
+.driver__title {
+    font-size: 25px;
+    float: left;
+    text-align: left;
+    width: 95%;
+    margin-bottom: 1.5vh;
+    margin-left: 2vw;
+}
+
+.driver__ddm{
+    width: 30px;
+    height: 30px;
+}
+
+.driver__welcome {
+    font-size: 21px;
+    float: center;
+    text-align: center;
+    margin-bottom: 1vh;
+}
+
+.driver__startPara {
+    font-size: 18px;
+    float: center;
+    text-align: center;
+}
+
+#shiftButton {
+    color: white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0.75vh;
+    border-radius: 20%;
+}
+
+.driver__start_button {
+    background-color: black;
+}
+
+.driver__stop_button {
+    background-color: red;
+}
+
+.driver__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    text-align: center;
+    background-color: white;
+    min-height: 75vh;
+}
+
+.driver__find_button {
+    background-color: black;
+    color: white;
+    border-radius: 20%;
+}
+
+.driver__footer {
+    text-align: center;
+    width: 100%;
+    padding: 20px 0;
+    
+}
+
+.driver__contact {
+    margin-left: 2vw;
+    margin-top: 1vh;
+    font-size: 30px;
+}
+
+.driver__icons {
+    margin-left: 2vw;
+}
+
+.driver__contact_info {
+    margin-left: 2vw;
+}
+
+.fa:not(:last-child) {
+    margin-right: 10px;
+}
+
+
+
+/*Upload page*/
+.wrap{
+    position: relative;
+    width: 450px;
+    background-color: rgb(190, 190, 190)  ;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 50px;
+}
+
+.wrap__span1{
+    display: flex;
+    justify-content: left;
+}
+
+.wrap__box{
+  background-color: #5a5a5a;
+  color: white;
+  padding: 60px 0;
+  position: relative;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.wrap__box input[type="file"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.wrap__btn
+{
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 6px;
+  
+}
+
+.wrap__btn:hover{
+    background: #2d9600;
+}
+
+@media(max-width:500px){
+    .window{
+        
+        width: 250px;
+    }
+    .window__form_input{
+        width: 100%;
+        height: 40px;
+    }
+    .window__form_label1{
+        font-size: 17px;
+    }
+
+    .window__form_label2{
+        font-size: 17px;
+    }
+    .window__form_link-box_link{
+        font-size: 15px;
+    }
+
+    .window__form_btn{
+        padding: 10px 30px;
+        width: 100px;
+    }
+
+    .box{
+        width: 300px;
+
+    }
+    .box__title{
+        font-size: 35px;
+    }
+    .box__title2{
+        font-size: 25px;
+    }
+    .box__black-btn{
+        padding: 10px 30px;
+    }
+    .box__gray-btn{
+        padding: 10px 20px;
+    }
+    .wrap{
+        width: 250px;
+        background-color: #fff;
+    }
+    .wrap__title{
+        font-size: 25px;
+    }
+    /* driver page*/
+    .driverHead{
+        background-image: url("/images/backg.png") ;
+        background-repeat: no-repeat;
+        background-position: bottom;
+        background-size: contains;
+        padding: 30px 0;
+        color: #fff;
+        
+    }
+    .driver__ddm{
+        width: 30px;
+        height: 30px;
+        margin-top: 10px;
+        margin-right: 10px;
+    }
+    .driver__nav{
+        display: flex;
+        justify-content: space-between;
+    }
+    .driver__ddm_box{
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 0;
+        text-align: center;
+        width: 70px;
+        background-color: #fff;
+        padding: 20px;
+        margin-top: 75px;
+        margin-right: 20px;
+    }
+    .driver__ddm_link{
+        color: #000;
+        text-decoration: none;
+        display: block;
+
+    }
+    .driver__ddm_link:not(:last-child){
+        margin-bottom: 10px;
+    }
+    .appear{
+        display: block;
+    }
+    /* customer page*/
+    .map_image{
+        width: 100%;
+        height: 200px;
+    }
+    
+
+}

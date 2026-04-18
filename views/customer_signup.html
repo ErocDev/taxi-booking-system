@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="/js/main.js" defer></script>
+</head>
+<body class="body1">
+    <section class="sec2">
+        <div class="container">
+            <div class="window">
+                <div class="window__top">
+                    <span class="window__top_span1">T.S.E</span>
+                    <span class="window__top_span2 switch" id="span1">Customer</span>
+                </div>
+                <h1 class="window__title">Sign up</h1>
+                <form action="/customer-signup" method="POST" class="window__form">
+                   <label for="name" class="window__form_label1">First Name</label>
+                   <input type="text" class="window__form_input" placeholder="" name="fName" requied>
+                   <label for="surname" class="window__form_label1">Last Name</label>
+                   <input type="text" class="window__form_input" placeholder="" name="lName" required>
+                   <label for="username" class="window__form_label1">Username</label>
+                   <input type="text" class="window__form_input" placeholder="" name="username" required>
+                   <label for="password" class="window__form_label2">Password</label>
+                   <input type="password" class="window__form_input" placeholder="" name="password" required>
+                   <label for="password" class="window__form_label2">Repeat password</label>
+                   <input type="password" class="window__form_input" placeholder="" name="confirmPassword" required>
+                   <div class="window__form_link-box">
+                        <a href="/driver-login" class="window__form_link-box_link">Log in</a>
+                        
+                   </div>
+                   <button class="window__form_btn" type="submit">Sign-Up</button>
+                   <a href="/" class="window__form_back">Go back</a>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

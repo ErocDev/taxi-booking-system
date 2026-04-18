@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script defer src="js/main.js"> </script>
+</head>
+<body class="body1">
+    <section class="sec2">
+        <div class="container">
+            <div class="window">
+                <div class="window__top">
+                    <span class="window__top_span1">T.S.E</span>
+                    <span class="window__top_span2 " id="span1">Driver</span>
+                </div>
+                <h1 class="window__title">Log in</h1>
+                <form action="/driver-login" method="POST" class="window__form">
+                   <label for="username" class="window__form_label1">Username</label>
+                   <input type="username" class="window__form_input" placeholder="" name="username" required>
+                   <label for="password" class="window__form_label2">Password</label>
+                   <input type="password" class="window__form_input" placeholder="" name="password" required>
+                   <div class="window__form_link-box">
+                        <a href="/driver-signup" class="window__form_link-box_link">Sign up</a>
+                        <a href="" class="window__form_link-box_link">Forgot password?</a>
+                   </div>
+                   <button class="window__form_btn" type="submit">Login</button>
+                   <a href="/" class="window__form_back">Go back</a>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>
